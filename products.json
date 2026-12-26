@@ -1,1 +1,22 @@
-
+[
+    {
+        "name": "Laptop",
+        "price": 120000,
+        "currency": "PKR"
+    },
+    {
+        "name": "Mouse",
+        "price": 1500,
+        "currency": "PKR"
+    },
+    {
+        "name": "Keyboard",
+        "price": 3500,
+        "currency": "PKR"
+    },
+    {
+        "name": "Headphones",
+        "price": 5000,
+        "currency": "PKR"
+    }
+]
